@@ -11,7 +11,6 @@ DESCRIPTION
         -p DIR, --tmpdir[=DIR]
               interpret TEMPLATE relative to DIR; if DIR is not specified,use $TEPDIR if set,else/tmp. With this    option, TMPLATE must not be an absolute name; unlike with -t, TEMPLATE may contain slashes,but mktemp creates only the final component
          -t  interpret TEMPLATE as a single file name component, relative to a directory: $TMPDIR, if set; else the directory specified via -p;else /tmp[deprecated]
-![](/home/nivedita/Pictures/Screenshot from 2018-09-18 00-06-08.png)
 
 
 
